@@ -387,7 +387,7 @@ to_ex_doc_format(ExDocOpts0) ->
                             [{Key,MermaidMap}] -> MermaidMap
                           end,
                 New = merge_before_closing_body_tag(Mermaid, Existing),
-                lists:keyreplace(Key, 1, Opts, {Key, New});
+                lists:keystore(Key, 1, Opts, {Key, New});
             (OtherOpt, Opts) ->
                 rebar_api:warn("unknown ex_doc option ~p", [OtherOpt]),
                 [OtherOpt | Opts]
