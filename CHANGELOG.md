@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v0.4.0]
+
+- Update ex_doc to 0.40.5
+
 ## [v0.3.0]
 
 - Update ex_doc to 0.40.3
@@ -14,10 +18,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [v0.2.31]
 
-- Add more ex_doc config support [#120](https://github.com/jelly-beam/rebar3_ex_doc/pull/120) 
-## [v0.2.30] 
+- Add more ex_doc config support [#120](https://github.com/jelly-beam/rebar3_ex_doc/pull/120)
+## [v0.2.30]
 
- - updated release to correct problems in assets from 0.2.29 
+ - updated release to correct problems in assets from 0.2.29
 
 ## [v0.2.29]
 
@@ -29,11 +33,11 @@ Add backwards compat support for extras options as maps [#112](https://github.co
 
 ## [v0.2.27]
 
-- Update to ex_doc 0.38.1 [#111](https://github.com/jelly-beam/rebar3_ex_doc/pull/111) 
+- Update to ex_doc 0.38.1 [#111](https://github.com/jelly-beam/rebar3_ex_doc/pull/111)
 
 ## [v0.2.26]
 
-- Update to ex_doc 0.37.3 [#109](https://github.com/jelly-beam/rebar3_ex_doc/pull/109) 
+- Update to ex_doc 0.37.3 [#109](https://github.com/jelly-beam/rebar3_ex_doc/pull/109)
 
 ## [v0.2.25]
 

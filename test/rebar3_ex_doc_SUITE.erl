@@ -241,7 +241,7 @@ generate_docs_with_output_set_in_config(Config) ->
     StubConfig = #{
         app_src => #{version => "0.1.0"},
         dir => data_dir(Config),
-        name => "output_set_in_config_docs",
+        name => "output_docs",
         config =>
             {ex_doc, [
                 {source_url, <<"https://github.com/eh/eh">>},
@@ -263,7 +263,7 @@ generate_docs_overriding_output_set_in_config(Config) ->
         app_src => #{version => "0.1.0"},
         dir => data_dir(Config),
         args => "--output bar_docs",
-        name => "override_output_set_in_config_docs",
+        name => "override_docs",
         config =>
             {ex_doc, [
                 {source_url, <<"https://github.com/eh/eh">>},
